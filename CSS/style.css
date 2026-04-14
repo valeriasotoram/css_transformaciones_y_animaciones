@@ -1,0 +1,97 @@
+*{
+    background-color: aqua;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+p{
+    margin: 80px 0;
+}
+
+body{
+    padding: 60px;
+}
+
+.transforms,
+.animations{
+    margin: 80px 0;
+}
+
+.transforms > h2,
+.animations > h2 {
+    margin-bottom: 80px;
+    transform: skew(35deg);
+}
+
+.box1{
+    background-color: aliceblue;
+    width: 80px;
+    height: 80px;
+
+    /* transform: translate(125px, -125px); */
+    /* transform: scale(2); translate: (150px, 60px); */
+    transition: 0.6s;
+}
+
+.box1:hover{
+    transform: scale(2) rotate(360deg);
+
+}
+
+
+.text-cont{
+    margin: 80px 0;
+    padding: 20px;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: flex-end;
+    gap: 40px;
+}
+
+.text-cont > a {
+    color: blueviolet;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.6s;
+}
+
+.text-cont > a:hover {
+    transform: scale(1.2) ;
+}
+
+.box2{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    animation: moveChangeColor 4s;
+    /* animation-name: moveChangeColor;
+    animation-duration: 4s; */
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes moveChangeColor {
+    0%{
+        transform: translateX(0) scale(0);
+        background-color: blue;
+        border-radius: 100%;
+    }
+
+    50%{
+        background-color: brown;
+        transform: scale(2);
+    }
+    100%{
+        transform: translateX(400px) scale(1.5);
+        background-color: chartreuse;
+
+    }
+
+
+
+    
+}
